@@ -63,7 +63,7 @@ function configurar() {
   ]);
   rs.getRange('A9:B9').setValues([['Por paquete', 'Solicitudes']]);
   const paquetes = ['Paquete Essential (5 horas)', 'Paquete Party (5 horas)', 'Paquete Experience (5 horas)',
-    'Servicio personalizado / otra opción', 'No estoy seguro, necesito asesoría'];
+    'Carrito de shots navideño', 'Servicio personalizado / otra opción', 'No estoy seguro, necesito asesoría'];
   rs.getRange(10, 1, paquetes.length, 2).setValues(
     paquetes.map((p, i) => [p, '=COUNTIF(Solicitudes!I:I,A' + (10 + i) + ')']));
   ['A1:B1', 'A9:B9'].forEach(a => rs.getRange(a).setFontWeight('bold').setBackground('#1F1A33').setFontColor('#FFFFFF'));

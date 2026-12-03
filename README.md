@@ -26,13 +26,15 @@ Pendiente: completar el aviso de privacidad con el nombre legal del responsable 
 
 ```
 index.html          Landing (conectada a Google Sheets y Calendar)
-img/                Flyers de los 3 paquetes
+img/                Flyers de los 3 paquetes y del carrito navideño
 apps-script/Code.gs Copia del script de Google (la versión que corre está en script.google.com)
 ```
 
 ## Paquetes (de los flyers del 19 nov 2026)
 
-Essential $2,990, Party $3,990 y Experience $4,990 (MXN), los tres de 5 horas. Cualquier cambio de precios o de lo que incluye cada paquete necesita aprobación.
+Essential $2,990, Party $3,990 y Experience $4,990 (MXN), los tres de 5 horas.
+
+Promo de temporada (flyer del 3 dic 2026): **Carrito de shots navideño**, $2,500 MXN, 100 shots, 3 sabores, se aparta con $500, promoción limitada a 10 fechas. Servicio con alcohol solo para mayores de edad. Flyer en `img/carrito-navideno.jpg`. Cualquier cambio de precios o de lo que incluye cada paquete necesita aprobación.
 
 ---
 ZOLKO INTEGRATIONS — Primero entendemos. Después integramos.
