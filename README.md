@@ -34,7 +34,11 @@ apps-script/Code.gs Copia del script de Google (la versión que corre está en s
 
 Essential $2,990, Party $3,990 y Experience $4,990 (MXN), los tres de 5 horas.
 
-Promo de temporada (flyer del 3 dic 2026): **Carrito de shots navideño**, $2,500 MXN, 100 shots, 3 sabores, se aparta con $500, promoción limitada a 10 fechas. Servicio con alcohol solo para mayores de edad. Flyer en `img/carrito-navideno.jpg`. Cualquier cambio de precios o de lo que incluye cada paquete necesita aprobación.
+Promo de temporada (3 dic 2026): **Carrito de shots navideño**. 100 shots, 3 sabores, se aparta con $500. Servicio con alcohol solo para mayores de edad. Flyer en `img/carrito-navideno.jpg`.
+
+- **Promo $2,500:** solo al contratarlo junto con Essential, Party o Experience, y solo para 10 fechas. En el formulario es la casilla "Agregar Carrito de shots navideño a mi paquete"; en la hoja llega como `Paquete ... + Carrito navideño (promo $2,500)`.
+- **Precio regular $3,999:** si se contrata solo (opción "Carrito de shots navideño").
+- En la pestaña **Resumen** de la hoja: solicitudes con promo, promos apartadas/pagadas/realizadas y lugares disponibles (de 10). Los conteos por paquete incluyen los que llevan el carrito. Cualquier cambio de precios o de lo que incluye cada paquete necesita aprobación.
 
 ---
 ZOLKO INTEGRATIONS — Primero entendemos. Después integramos.
